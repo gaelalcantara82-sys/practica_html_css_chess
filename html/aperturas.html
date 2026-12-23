@@ -1,209 +1,377 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
-    
-    <title>Aperturas Ajedrez</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre las principales aperturas y defensas del ajedrez con 64 Squares.">
+    <title>64 Squares | Aperturas</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
     <header>
-        <h1>Aperturas de Ajedrez</h1>
-        <nav>
+        <h1>64 Squares</h1>
+        <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="index.html">Indice</a></li>
-                
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reglas.html">Reglas</a></li>
+                <li><a href="piezas.html">Piezas</a></li>
+                <li><a href="aperturas.html" aria-current="page">Aperturas</a></li>
+                <li><a href="estrategia.html">Estrategia</a></li>
+                <li><a href="historia.html">Historia</a></li>
             </ul>
         </nav>
     </header>
+
     <main>
-        <sec>
-            <h2>Introducción a las Aperturas</h2>
-            <p>Las aperturas son las primeras secuencias de movimiento que se realizan en una partida de ajedrez y se sirven para dominar el centro del tablero, desarrollar las piezas y contruir una ventaja desde el inicio de la partida.</p>
+        <h1>Aperturas de ajedrez</h1>
 
-        </sec>
-        <sec>
+        <nav aria-label="Índice de aperturas">
+            <h2>Índice</h2>
+            <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#abiertas">Aperturas abiertas</a></li>
+                <li><a href="#semiabiertas">Aperturas semiabiertas</a></li>
+                <li><a href="#cerradas">Aperturas cerradas</a></li>
+                <li><a href="#resumen">Resumen</a></li>
+            </ul>
+        </nav>
+
+        <section id="introduccion">
+            <h2>Introducción a las aperturas</h2>
+            <p>
+                Las aperturas son las primeras secuencias de movimientos que se realizan
+                en una partida de ajedrez. Su objetivo es controlar el centro del tablero,
+                desarrollar las piezas y construir una posición favorable desde el inicio
+                de la partida.
+            </p>
+        </section>
+
+        <section id="abiertas">
             <h2>Aperturas abiertas</h2>
-            <p>Estas son las aperturas que comienzan con el movimiento del peón de delante del rey blanco a e4 y que las piezas negras responden con peón del rey  a e5</p>
-            <p>Algunas de las más famosas son: </p>
-            <article>
-                <h3>Apertura Italiana</h3>
-                <p>La Apertura Italiana es una de las aperturas más antiguas y reconocidas en el ajedrez. Comienza con el movimiento 1.e4, y las piezas negras responden con 1.e5. Despues se mueve el caballo de  g1 a f3 y las negras responden desarrollando el caballo de b8 a c3, y para acabar las blancas avanzan el alfil de f1 a c4.</p>
-                <img src="../img/ITALIAN_OPENING_VARIATIONS_480x480.webp" alt="Apertura Italiana" width="250" height="250">
-                <p>La idea principal de esta apertura es preparar un ataque al peon de f7, que esta amenazado por el alfil y que puede ser atacado por el caballo con un movimiento.</p>
-                <img src="../img/Apertura-Italiana.01.png" alt="Apertura Italiana 2" width="250" height="250">
-                <p>Tras esto la idea es avanzar el peón de d2 a d4 y protegerlo con el peón de c2 para formar un dominio en el centro del tablero.</br> Las negras tratan de hacer lo mismo atacando el punto f2 y tratan de atacar el alfil de c4 con el peón de d7 lo antes posible.</p>
-                <p>Tambien se suele despues de avanzar el alfil enrocar para proteger el rey.</p>
-                <p>Es una apertura sencilla de aprender pero debido a las muchas variantes que tiene y los distintos estilos de juego (giuoco piano, gambito Evans...) es difícil de perfeccionar y dominar.</p>
-            </article>
-            <article>
-                <h3>Apertura Española</h3>
-                <p>Esta es otra de las aperturas más conocidas en el ajedrez.</br> Comienza igual que la Apertura Italiana con peón a e4 y las negras responden con peón a e5. Despues, al igual que en la apertura italiana, las blancas desarrollan el caballo de g1 a f3 y las negras avanzan su caballo de b8 a c3. Aquí es donde cambia la cosa, ya que esta vez las blancas avanzan el alfil de f1 a b5</p>
-                <img src="../img/images.jpeg" alt="Apertura Española" width="250" height="250">
-                <p>Lo próximo sería intentar avanzar el peon a c3 y el otro a d4, comerse el peón de e5. También pueden hacer el enroque corto y así poder mover la torre a e1, proteger el rey y más adelante conectar las torres.</p>
-                <p>Esta es la apertura más estudiada y es la apertura más analizada de las aperturas abiertas, por lo que su dificultad es avanzada, pero sus primeros movimientos son intuitivos y un principiante puede aprenderlos y dominarlos.</p>
+            <p>
+                Son las aperturas que comienzan con el movimiento del peón de delante
+                del rey blanco a e4 y en las que las piezas negras responden con el
+                peón del rey a e5.
+            </p>
+            <p>Algunas de las más famosas son:</p>
 
+            <article>
+                <h3>Apertura italiana</h3>
+                <p>
+                    La apertura italiana es una de las aperturas más antiguas y reconocidas
+                    del ajedrez. Comienza con los movimientos 1. e4 e5 2. Cf3 Cc6 3. Ac4.
+                </p>
+                <img src="../img/ITALIAN_OPENING_VARIATIONS_480x480.webp"
+                     alt="Variantes de la apertura italiana" width="250" height="250">
+                <p>
+                    Las blancas desarrollan el alfil hacia c4, desde donde apunta al punto
+                    débil f7, que inicialmente solo está protegido por el rey negro. El
+                    caballo de f3 contribuye al desarrollo y al control del centro.
+                </p>
+                <img src="../img/Apertura-Italiana.01.png"
+                     alt="Posición de la apertura italiana" width="250" height="250">
+                <p>
+                    Una de las ideas habituales es avanzar el peón de d2 a d4 para luchar
+                    por el dominio del centro. El peón de c2 puede avanzar a c3 para apoyar
+                    ese avance. Las negras también buscan desarrollar sus piezas y, en
+                    algunas variantes, atacar el alfil blanco de c4 mediante ...d5.
+                </p>
+                <p>
+                    También es habitual enrocar pronto para proteger al rey y facilitar
+                    la conexión de las torres.
+                </p>
+                <p>
+                    Es una apertura sencilla de aprender, pero tiene muchas variantes y
+                    diferentes estilos de juego, como el Giuoco Piano o el gambito Evans.
+                    Por eso, resulta más difícil de perfeccionar y dominar.
+                </p>
             </article>
+
+            <article>
+                <h3>Apertura española</h3>
+                <p>
+                    Esta es otra de las aperturas más conocidas del ajedrez. Comienza con
+                    los movimientos 1. e4 e5 2. Cf3 Cc6 3. Ab5.
+                </p>
+                <img src="../img/images.jpeg"
+                     alt="Posición de la apertura española" width="250" height="250">
+                <p>
+                    Al igual que en la apertura italiana, las blancas desarrollan primero
+                    el caballo de g1 a f3. Sin embargo, en este caso el alfil se desplaza
+                    a b5, donde presiona al caballo negro de c6.
+                </p>
+                <p>
+                    Entre sus planes habituales se encuentra avanzar el peón de c2 a c3
+                    y posteriormente jugar d4 para luchar por el centro. También es
+                    frecuente realizar el enroque corto y colocar la torre en e1 para
+                    aumentar la presión sobre el centro.
+                </p>
+                <p>
+                    Es una de las aperturas más estudiadas y analizadas del ajedrez.
+                    Aunque sus primeros movimientos son intuitivos y accesibles para
+                    principiantes, dominar sus numerosas variantes requiere bastante estudio.
+                </p>
+            </article>
+
             <article>
                 <h3>Gambito de rey</h3>
-                <p>Esta apertura tiene muchas variantes y comienza con peón a e4 y despues del peón a e5, sacrificamos el peón de f2 moviéndolo a f4.</p>
-                <img src="../img/gambitoderey.jpeg" alt="Gambito de rey" width="250" height="250">
-                <p>La idea tras este sacrificio es sacrificar un peón para poder formar un gran ataque y poder dominar el centro del tablero. Tiene muchas variantes, a continuación escogeré algunas y las explicare:</br></p>
-                <sec>
+                <p>
+                    Esta apertura tiene muchas variantes y comienza con los movimientos
+                    1. e4 e5 2. f4. Las blancas ofrecen el peón de f4 para intentar
+                    conseguir iniciativa.
+                </p>
+                <img src="../img/gambitoderey.jpeg"
+                     alt="Posición del gambito de rey" width="250" height="250">
+                <p>
+                    La idea de este gambito es entregar un peón a cambio de posibilidades
+                    de ataque, un desarrollo rápido y mayor influencia en el centro del
+                    tablero. Existen diferentes formas de jugar esta apertura:
+                </p>
+
+                <section>
                     <h4>Gambito de rey aceptado</h4>
-                    <p>Este ocurre cuando las negras aceptan el sacrificio del peón.</p>
+                    <p>
+                        Ocurre cuando las negras aceptan el sacrificio y capturan el peón
+                        de f4 con su peón de e5.
+                    </p>
+
                     <h5>Gambito de caballo</h5>
-                    <p>Desarrollamos el  caballo a f3. Esto sirve para protegerse de Dama a h4 y a la vez fortalecer el centro.</p>
+                    <p>
+                        Las blancas desarrollan el caballo a f3. Este movimiento ayuda a
+                        controlar el centro y evita que las negras puedan dar jaque con
+                        la dama en h4 con tanta facilidad.
+                    </p>
+
                     <h5>Gambito de alfil</h5>
-                    <p>Avanzamos el alfil a c4, con lo que atacas el punto debil de la defensa negra y aceleras el desarrollo de las piezas. </p>
+                    <p>
+                        Las blancas desarrollan el alfil a c4, desde donde presiona el
+                        punto débil f7 y acelera el desarrollo de las piezas.
+                    </p>
+                </section>
 
-                </sec>
-                <sec>
-                    <h4>Gambito del rey declinado</h4>
-                    <p>Este ocurre cuando las negras declinan el sacrificio del peón. La forma más habitual es moviendo el alfil a c5.</p>
-                    <p>Hay múltiples formas de jugar esta posición. Pero es una posición arriesgada con la que las blancas pueden perder dominio en el centro y material en las primeras jugadas y por eso a dia de hoy no es una apertura demasiado jugada.</p>
-
-                </sec>
-
+                <section>
+                    <h4>Gambito de rey declinado</h4>
+                    <p>
+                        Ocurre cuando las negras rechazan capturar el peón ofrecido.
+                        Existen diferentes respuestas, entre ellas 2...Ac5 y 2...d5.
+                    </p>
+                    <p>
+                        Es una apertura arriesgada y muy dinámica. Las blancas entregan
+                        material para conseguir actividad, pero deben jugar con precisión
+                        para evitar quedarse en desventaja.
+                    </p>
+                </section>
             </article>
-        </sec>
-        <sec>
-            
+        </section>
+
+        <section id="semiabiertas">
             <h2>Aperturas semiabiertas</h2>
-            <p>Estás son las aperturas en las que las negras responden con un movimiento distinto que peón a e5.</p>
-            <p>Las que más destacan son:</p>
+            <p>
+                Son aquellas en las que las blancas comienzan con 1. e4 y las negras
+                responden con un movimiento distinto de 1...e5.
+            </p>
+            <p>Entre las más destacadas se encuentran:</p>
+
             <article>
-                <h3>Defensa Siciliana</h3>
-                <p>Esta defensa empieza con peón a c5. Esta caracterizada por su carácter agresivo y la variedad de planes de ataque.</p>
-                <img src="../img/defensa-siciliana.jpeg" alt="Defensa Siciliana" width="250" height="250">
-                <p>La continuación más habitual a esta Línea Principal es caballo a f3. A esto negras puede responder tanto con caballo c6 como con peón a d6 o peón a e6.</p>
-                <p>Despues de que las blancas avancen el peón a d4 y negras respondas comiento con el caballo o peón, las blancas tienen varias posibilidades:</br>
-                <ul>
-                    <li>Comer con el caballo a lo que negras deben responder con caballo f6 o dama</li>
-                    <li>Comer con la dama, esto solo se usa en caso de que se avanzara el peón a d6.</li>
-                </ul></p>
-                <p> La finalidad es generar una posición asimétrica y dominar la columna d.</p>
+                <h3>Defensa siciliana</h3>
+                <p>
+                    Esta defensa comienza con 1. e4 c5. Se caracteriza por su carácter
+                    agresivo, sus posiciones asimétricas y la gran variedad de planes
+                    de ataque que ofrece.
+                </p>
+                <img src="../img/defensa-siciliana.jpeg"
+                     alt="Posición de la defensa siciliana" width="250" height="250">
+                <p>
+                    Una continuación habitual es 2. Cf3. Las negras pueden responder
+                    con movimientos como 2...Cc6, 2...d6 o 2...e6.
+                </p>
+                <p>
+                    Una de las ideas principales de las blancas es avanzar posteriormente
+                    el peón a d4. En una línea habitual, las negras capturan ese peón con
+                    el peón de c5 y las blancas suelen recuperar material con el caballo
+                    de f3: 1. e4 c5 2. Cf3 d6 3. d4 cxd4 4. Cxd4.
+                </p>
+                <p>
+                    La defensa siciliana busca crear una posición desequilibrada en la
+                    que las negras puedan luchar por la iniciativa y generar contrajuego,
+                    especialmente en el flanco de dama.
+                </p>
             </article>
+
             <article>
                 <h3>Defensa Caro-Kann</h3>
-                <p>Esta defensa consiste en despues de que las blancas jueguen peón a e4, las negras mueven el peón de c7 a c6.</p>
-                <img src="../img/defensa caro kann.jpeg" alt="Defensa Caro-Kann" width="250" height="250">
-                <p>La idea es despues avanzar el peón de d7 a d5 para atacar el centro blanco. Es bastante similar a la defensa francesa pero no encarcela al alfil de las casillas blancas.</p>
-                <p>Se considera muy posicional. Tiene multiples variantes. Puedes desarrollar los caballos y los alfiles para que tengan diagonales activas, pero la idea principal es formar una defensa sólida.</p>
+                <p>
+                    Esta defensa comienza después de que las blancas jueguen 1. e4,
+                    cuando las negras responden con 1...c6.
+                </p>
+                <img src="../img/defensa caro kann.jpeg"
+                     alt="Posición de la defensa Caro-Kann" width="250" height="250">
+                <p>
+                    La idea principal es avanzar posteriormente el peón de d7 a d5
+                    para atacar el centro blanco. Es similar a la defensa francesa,
+                    pero permite desarrollar el alfil de casillas blancas antes de
+                    cerrar la posición con ...e6.
+                </p>
+                <p>
+                    Se considera una defensa sólida y bastante posicional. Tiene
+                    múltiples variantes y permite desarrollar las piezas buscando
+                    una estructura de peones resistente.
+                </p>
             </article>
-            <article>
-                <h3>Defensa Francesa</h3>
-                <p>La defensa francesa es una apertura en la que se suceden los movimientos 1. e4 e6 y suele seguir con 2.d4 d5.</br> Con esto, lucharemos por el centro con nuestros peones.</p>
-                <img src="../img/defensa-francesa.jpeg" alt="Defensa Francesa" width="250" height="250">
-                <p>Con esta defensa despues de unos cuantos movimientos, podrás proteger el enroque y establecer un equilibrio en el centro.</p>
 
+            <article>
+                <h3>Defensa francesa</h3>
+                <p>
+                    La defensa francesa comienza con los movimientos 1. e4 e6 y suele
+                    continuar con 2. d4 d5. Con esta defensa, las negras luchan por el
+                    centro mediante sus peones y buscan cuestionar la posición central
+                    de las blancas.
+                </p>
+                <img src="../img/defensa-francesa.jpeg"
+                     alt="Posición de la defensa francesa" width="250" height="250">
+                <p>
+                    Una de sus características es que el alfil de casillas blancas de
+                    las negras puede quedar limitado por su propia estructura de peones.
+                    A cambio, las negras consiguen una posición sólida y diferentes
+                    posibilidades de contrajuego.
+                </p>
             </article>
-        </sec>
-        <sec>
+        </section>
+
+        <section id="cerradas">
             <h2>Aperturas cerradas</h2>
-            <p>Son las que empiezan con las blancas movviendo el peón de d2 a d4 y normalmente se contestan con d5.</p>
+            <p>
+                Son aquellas que suelen comenzar con las blancas moviendo el peón de
+                d2 a d4. Una respuesta habitual de las negras es avanzar el peón de
+                d7 a d5.
+            </p>
             <p>Algunas de las principales son:</p>
+
             <article>
                 <h3>Gambito de dama</h3>
-                <p>Comenzamos con peón a d4 y negras responden con d5, despues blancas responden con c4. Esta es su línea principal. Se le llama gambito por el aparante sacrificico del peón, pero si las negras comen incurren en una desventaja.</p>
-                <img src="../img/gambito-de-dama.jpeg" alt="Gambito de dama" width="250" height="250">
-                <p>Tiene dos versiones, el gambito de dama aceptado, cuando come el peón, y gambito de dama denegado, cuando no lo come.</p>
+                <p>
+                    Comienza con los movimientos 1. d4 d5 2. c4. Las blancas ofrecen
+                    el peón de c4 para intentar conseguir un mayor control del centro.
+                </p>
+                <img src="../img/gambito-de-dama.jpeg"
+                     alt="Posición del gambito de dama" width="250" height="250">
+                <p>
+                    Se le llama gambito por el aparente sacrificio del peón, aunque si
+                    las negras lo capturan, las blancas pueden recuperar el material y
+                    obtener actividad en el centro.
+                </p>
+                <p>
+                    Tiene dos versiones principales: el gambito de dama aceptado,
+                    cuando las negras capturan el peón de c4, y el gambito de dama
+                    rehusado, cuando deciden no capturarlo.
+                </p>
             </article>
+
             <article>
                 <h3>Sistema de Londres</h3>
-                <p>Es una apertura popular para las blancas cuando empiezan con d4. Se considera sistema porque las negras pueden hacer los mismos movimientos para los ataques de las blancas.</p>
-                <img src="../img/sistema de londres.jpeg" alt="Sistema de Londres" width="250" height="250">
+                <p>
+                    Es un sistema de apertura popular para las blancas, que normalmente
+                    comienzan con 1. d4 y desarrollan sus piezas siguiendo una
+                    disposición bastante estable.
+                </p>
+                <img src="../img/sistema de londres.jpeg"
+                     alt="Posición del sistema de Londres" width="250" height="250">
+                <p>
+                    Se considera un sistema porque las blancas suelen buscar una
+                    estructura de piezas similar independientemente de las respuestas
+                    de las negras. Su objetivo es conseguir un desarrollo sólido,
+                    controlar el centro y preparar el enroque sin necesidad de
+                    memorizar tantas variantes como en otras aperturas.
+                </p>
             </article>
-        </sec>
-        <sec>
-            <header>
-                <h2>Resumen</h2>
-            </header>
-            <main>
-                <article>
-                    <table border="2">
-                        <thead>
-                            <tr>
-                                <th>Nombre de apertura</th>
-                                <th>Tipo de apertura</th>
-                                <th>Movimientos iniciales</th>
-                                <th>Explicación</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                                <!-- Aperturas abiertas -->
-                            <tr>
-                                <td>Apertura italiana</td>
-                                <td rowspan="3">Abierta</td>
-                                <td>1. e4 e5 2. Cf3 Cc6</td>
-                                <td>Busca un desarrollo rápido y presión sobre el punto débil f7.</td>
-                            </tr>
-                            <tr>
-                                <td>Apertura española</td>
-                                <td>1. e4 e5 2. Cf3 Cc6 3. Ab5</td>
-                                <td>Presiona el caballo de c6 y busca conseguir una ventaja posicional.</td>
-                            </tr>                                
-                            <tr>
-                                <td>Gambito de rey</td>
-                                <td>1. e4 e5 2. f4</td>
-                                <td>Las blancas sacrifican un peón para conseguir iniciativa y posibilidades de ataque.</td>
-                            </tr>
+        </section>
 
-                            <!-- Aperturas semiabiertas -->
-                            <tr>
-                                <td>Defensa siciliana</td>                                    <td rowspan="3">Semiabierta</td>
-                                <td>1. e4 c5</td>
-                                <td>Las negras luchan por el centro y buscan una posición asimétrica y dinámica.</td>
-                            </tr>
-                            <tr>
-                                <td>Defensa Caro-Kann</td>
-                                <td>1. e4 c6</td>
-                                <td>Busca disputar el centro mediante ...d5, manteniendo una estructura sólida.</td>
-                            </tr>
-                            <tr>
-                                <td>Defensa francesa</td>
-                                <td>1. e4 e6</td>
-                                <td>Las negras preparan ...d5 para atacar el centro blanco y generar contrajuego.</td>
-                            </tr>
+        <section id="resumen">
+            <h2>Resumen de las principales aperturas</h2>
 
-                            <!-- Aperturas cerradas -->
-                            <tr>
-                                <td>Gambito de dama</td>
-                                <td rowspan="2">Cerrada</td>
-                                <td>1. d4 d5 2. c4</td>
-                                <td>Las blancas ofrecen un peón para intentar conseguir mayor control del centro.</td>
-                            </tr>
-                            <tr>
-                                <td>Sistema Londres</td>
-                                <td>1. d4 d5 2. Af4</td>
-                                <td>Busca un desarrollo sólido y una estructura de piezas fácil de organizar.</td>
-                            </tr>
-                     </tbody>
-                    </table>
-                </article>
-            </main>
-        </sec>
+            <table border="2">
+                <thead>
+                    <tr>
+                        <th colspan="4">Clasificación de las aperturas de ajedrez</th>
+                    </tr>
+                    <tr>
+                        <th scope="col">Nombre de la apertura</th>
+                        <th scope="col">Tipo de apertura</th>
+                        <th scope="col">Movimientos iniciales</th>
+                        <th scope="col">Explicación</th>
+                    </tr>
+                </thead>
 
+                <tbody>
+                    <!-- Aperturas abiertas -->
+                    <tr>
+                        <td>Apertura italiana</td>
+                        <td rowspan="3">Abierta</td>
+                        <td>1. e4 e5 2. Cf3 Cc6 3. Ac4</td>
+                        <td>Busca un desarrollo rápido y presión sobre el punto débil f7.</td>
+                    </tr>
+                    <tr>
+                        <td>Apertura española</td>
+                        <td>1. e4 e5 2. Cf3 Cc6 3. Ab5</td>
+                        <td>Presiona el caballo de c6 y busca conseguir una ventaja posicional.</td>
+                    </tr>
+                    <tr>
+                        <td>Gambito de rey</td>
+                        <td>1. e4 e5 2. f4</td>
+                        <td>Las blancas ofrecen un peón para conseguir iniciativa y posibilidades de ataque.</td>
+                    </tr>
 
-            
+                    <!-- Aperturas semiabiertas -->
+                    <tr>
+                        <td>Defensa siciliana</td>
+                        <td rowspan="3">Semiabierta</td>
+                        <td>1. e4 c5</td>
+                        <td>Las negras luchan por el centro y buscan una posición asimétrica y dinámica.</td>
+                    </tr>
+                    <tr>
+                        <td>Defensa Caro-Kann</td>
+                        <td>1. e4 c6</td>
+                        <td>Busca disputar el centro mediante ...d5, manteniendo una estructura sólida.</td>
+                    </tr>
+                    <tr>
+                        <td>Defensa francesa</td>
+                        <td>1. e4 e6</td>
+                        <td>Las negras preparan ...d5 para atacar el centro blanco y generar contrajuego.</td>
+                    </tr>
 
-        
+                    <!-- Aperturas cerradas -->
+                    <tr>
+                        <td>Gambito de dama</td>
+                        <td rowspan="2">Cerrada</td>
+                        <td>1. d4 d5 2. c4</td>
+                        <td>Las blancas ofrecen un peón para intentar conseguir mayor control del centro.</td>
+                    </tr>
+                    <tr>
+                        <td>Sistema de Londres</td>
+                        <td>1. d4 y Af4</td>
+                        <td>Busca un desarrollo sólido y una estructura de piezas fácil de organizar.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
     </main>
-    
 
-</body>
-<footer>
     <footer>
-    <div class="footer-contenido">
-        <h3>64 Squares</h3>
-        <p>Descubre, aprende y mejora tu ajedrez.</p>
-    </div>
+        <div class="footer-contenido">
+            <h3>64 Squares</h3>
+            <p>Descubre, aprende y mejora tu ajedrez.</p>
+        </div>
 
-    <div class="footer-copyright">
-        <p>&copy; 2026 64 Squares. Proyecto educativo de ajedrez.</p>
-    </div>
-     <div>
-        <p>Gael Alcántara Rodríguez y André Avendaño González.</p>
-    </div>
-</footer>
-</footer>
+        <div class="footer-copyright">
+            <p>&copy; 2026 64 Squares. Proyecto educativo de ajedrez.</p>
+        </div>
+
+        <div>
+            <p>Gael Alcántara Rodríguez y André Avendaño González.</p>
+        </div>
+    </footer>
+</body>
+
 </html>
